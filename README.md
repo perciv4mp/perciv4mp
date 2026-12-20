@@ -3,7 +3,8 @@
 резал,
 лез за кем-то
 вгрызаться в бока.
-<img width="850" height="200" alt="image" src="https://github.com/user-attachments/assets/e91a9cfc-4a8b-4305-a85e-4244cad4b3dd" />
+<img width="1199" height="499" alt="image" src="https://github.com/user-attachments/assets/660e2412-f0ed-49f6-a6fe-e600cac15d88" />
+
 
 
   на небе, красный, как марсельеза,
