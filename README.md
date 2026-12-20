@@ -3,7 +3,8 @@
 резал,
 лез за кем-то
 вгрызаться в бока.
-<img width="1199" height="499" alt="image" src="https://github.com/user-attachments/assets/660e2412-f0ed-49f6-a6fe-e600cac15d88" />
+<img width="1190" height="500" alt="image" src="https://github.com/user-attachments/assets/dc6a4353-08a0-4ff0-b46f-3a322eae8e9e" />
+
 
 
 
